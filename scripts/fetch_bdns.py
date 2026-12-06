@@ -97,6 +97,17 @@ class ApiError(Exception):
     pass
 
 
+def decode_body(raw: bytes) -> str:
+    """Decodifica el cuerpo de la API: UTF-8, y si falla cp1252 o latin-1."""
+    try:
+        return raw.decode("utf-8")
+    except UnicodeDecodeError:
+        try:
+            return raw.decode("cp1252")
+        except UnicodeDecodeError:
+            return raw.decode("latin-1")
+
+
 def get_json(path: str, params: dict) -> dict:
     url = API + path + "?" + urllib.parse.urlencode(params, safe="/")
     wait = 15.0
@@ -105,8 +116,15 @@ def get_json(path: str, params: dict) -> dict:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
             with urllib.request.urlopen(req, timeout=180) as resp:
-                data = json.loads(resp.read())
-            if isinstance(data, dict) and data.get("codigo", "").startswith("ERR_"):
+                raw = resp.read()
+            text = decode_body(raw)
+            try:
+                data = json.loads(text)
+            except json.JSONDecodeError as exc:
+                snippet = " ".join(text.strip().split())[:180]
+                last = f"respuesta no JSON ({exc.msg}; {snippet!r})"
+                raise ApiError(last)
+            if isinstance(data, dict) and str(data.get("codigo") or "").startswith("ERR_"):
                 last = f"{data.get('codigo')}: {data.get('error')}"
                 raise ApiError(last)
             return data
@@ -114,7 +132,7 @@ def get_json(path: str, params: dict) -> dict:
             last = f"HTTP {exc.code}"
             if exc.code == 400:  # error de validación: reintentar no sirve
                 raise ApiError(f"{last} {exc.read()[:200]!r}")
-        except (ApiError, urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError, OSError) as exc:
+        except (ApiError, urllib.error.URLError, TimeoutError, ConnectionError, OSError) as exc:
             last = last or repr(exc)
         log(f"  reintento {attempt}/{MAX_TRIES} tras error ({last}); espero {wait:.0f}s")
         time.sleep(wait)
