@@ -71,8 +71,10 @@ fechaRecepcion, mrr, nivel1, nivel2, nivel3, codigoInvente`.
 
 Solo biblioteca estándar, Python 3.9+. Un único hilo, 1 s entre peticiones (variable
 `BDNS_DELAY`), páginas de 10.000, reintentos con espera exponencial ante timeouts,
-`ERR_MANTENIMIENTO_BBDD` o 5xx. Es reanudable: se guarda el progreso por día (y por
-página en los días enormes) en `data/.work/`, que no se versiona.
+`ERR_MANTENIMIENTO_BBDD` o 5xx. Es reanudable: se guarda el progreso por día (y por página en los días enormes)
+en `data/.work/`. Los temporales (`.part.csv`, `.state.json`) no se versionan;
+los días ya cerrados del mes en curso sí se publican ahí hasta que exista el
+`AAAA-MM.csv.gz` mensual.
 
 ```sh
 python3 scripts/fetch_bdns.py --self-test                       # prueba del filtro
@@ -97,5 +99,7 @@ Buenas prácticas del SNPSAP: [guía de la API](https://www.infosubvenciones.es/
 
 ## Estado
 
-Ver `data/manifest.json`. La descarga inicial de 2022-2026 está en curso; los ficheros
-`data/` se irán añadiendo en sucesivos commits.
+Ver `data/manifest.json` (generado el 6 de diciembre de 2026). El volcado inicial
+está publicado: concesiones a personas jurídicas de enero de 2022 a noviembre de
+2026 en `data/concesiones/`, y los días 1–6 de diciembre de 2026 (mes aún abierto)
+en `data/.work/`. Convocatorias desde 2008 hasta 2026 en `data/convocatorias/`.
