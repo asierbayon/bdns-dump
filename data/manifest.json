@@ -1,0 +1,727 @@
+{
+ "concesiones": {
+  "2022-01": {
+   "api_total": 55804,
+   "bytes": 2625459,
+   "dni": 0,
+   "filas": 55796,
+   "kept": 55796,
+   "masked": 0,
+   "nie": 0,
+   "other": 8,
+   "sha256": "dfdc8e3d81dc00b4dc65a986ea8ccd4982bf31db00700cdb841cea6252f16a9d"
+  },
+  "2022-02": {
+   "api_total": 29251,
+   "bytes": 1494713,
+   "dni": 4,
+   "filas": 29214,
+   "kept": 29214,
+   "masked": 0,
+   "nie": 0,
+   "other": 33,
+   "sha256": "3ca09a76151e8af6ebd0352d433e5504518545249ea01ac55c0bc03396fcff8c"
+  },
+  "2022-03": {
+   "api_total": 79934,
+   "bytes": 3990013,
+   "dni": 0,
+   "filas": 79897,
+   "kept": 79897,
+   "masked": 0,
+   "nie": 1,
+   "other": 36,
+   "sha256": "6164e8193ab866e54e1c9a94c33ede9b4cb0c3d84adac8f2216615e27ab931c1"
+  },
+  "2022-04": {
+   "api_total": 61294,
+   "bytes": 3139656,
+   "dni": 0,
+   "filas": 61241,
+   "kept": 61241,
+   "masked": 0,
+   "nie": 1,
+   "other": 52,
+   "sha256": "5d32cb2d1fa33f6c46d0da63f09887b3094780419849c68edc7c99fb06f6a402"
+  },
+  "2022-05": {
+   "api_total": 91500,
+   "bytes": 4628935,
+   "dni": 0,
+   "filas": 91454,
+   "kept": 91454,
+   "masked": 0,
+   "nie": 1,
+   "other": 45,
+   "sha256": "7498b07b6e8f6832c244d088940da326c309ca5f6aee7430d5ec8b0fdbaef27f"
+  },
+  "2022-06": {
+   "api_total": 99390,
+   "bytes": 5009390,
+   "dni": 0,
+   "filas": 99246,
+   "kept": 99246,
+   "masked": 0,
+   "nie": 2,
+   "other": 142,
+   "sha256": "7fd83fa4da8428ad8456493e7a68fd92d9d389b146c68b4ce94807e38736df4c"
+  },
+  "2022-07": {
+   "api_total": 73011,
+   "bytes": 3871285,
+   "dni": 2,
+   "filas": 72877,
+   "kept": 72877,
+   "masked": 0,
+   "nie": 18,
+   "other": 114,
+   "sha256": "8acfc98cde66b0526666474d94ddbacb649dbdb0825b03a3f3fac2fe5b67592a"
+  },
+  "2022-08": {
+   "api_total": 48065,
+   "bytes": 2489864,
+   "dni": 0,
+   "filas": 47834,
+   "kept": 47834,
+   "masked": 0,
+   "nie": 0,
+   "other": 231,
+   "sha256": "a31857b2d7a9ad410906a0849f06d4a72be10f515811222d8d74718c8382a9dc"
+  },
+  "2022-09": {
+   "api_total": 115626,
+   "bytes": 5694563,
+   "dni": 0,
+   "filas": 115401,
+   "kept": 115401,
+   "masked": 0,
+   "nie": 0,
+   "other": 225,
+   "sha256": "13620fe93c4fa83637b542642f10d6724c9e0a1b795fcc21c4d6721b5a5ae39c"
+  },
+  "2022-10": {
+   "api_total": 94956,
+   "bytes": 4858159,
+   "dni": 0,
+   "filas": 94723,
+   "kept": 94723,
+   "masked": 0,
+   "nie": 0,
+   "other": 233,
+   "sha256": "8c7ebf11c811a8d9de7c79e3963d10be0665bc5dc3bd6b23e38850c8726d2307"
+  },
+  "2022-11": {
+   "api_total": 104401,
+   "bytes": 5417350,
+   "dni": 5,
+   "filas": 104203,
+   "kept": 104203,
+   "masked": 1,
+   "nie": 0,
+   "other": 192,
+   "sha256": "ce8050bc252c528f0c61d1a0c1e68eb54a7620396bfef2d4fb7a57e553be3137"
+  },
+  "2022-12": {
+   "api_total": 276181,
+   "bytes": 13143023,
+   "dni": 2,
+   "filas": 275934,
+   "kept": 275934,
+   "masked": 0,
+   "nie": 0,
+   "other": 245,
+   "sha256": "44ab074c518a40beda6dd100c2c267c7b4558e1fdf4f08ebba9a39fe87921ac4"
+  },
+  "2023-01": {
+   "api_total": 69632,
+   "bytes": 3291365,
+   "dni": 1,
+   "filas": 69539,
+   "kept": 69539,
+   "masked": 0,
+   "nie": 0,
+   "other": 92,
+   "sha256": "9d786f48f6de480b74d432979ffbf2fa064f7b84c58f644284bd040c2b332a8c"
+  },
+  "2023-02": {
+   "api_total": 43509,
+   "bytes": 2195197,
+   "dni": 0,
+   "filas": 43483,
+   "kept": 43483,
+   "masked": 0,
+   "nie": 0,
+   "other": 26,
+   "sha256": "cb8b808ee43f43ea6897ee64b11fb065cbd1d045f9cf27735c71d2815b6bc472"
+  },
+  "2023-03": {
+   "api_total": 115657,
+   "bytes": 5616116,
+   "dni": 0,
+   "filas": 115611,
+   "kept": 115611,
+   "masked": 0,
+   "nie": 0,
+   "other": 46,
+   "sha256": "6052be950a69f6ba999be9362ae716875338d1121bd56a50c5009b766dfcfd53"
+  },
+  "2023-04": {
+   "api_total": 74076,
+   "bytes": 3779407,
+   "dni": 0,
+   "filas": 74043,
+   "kept": 74043,
+   "masked": 0,
+   "nie": 0,
+   "other": 33,
+   "sha256": "16402f327202648aa605f359bffbd66a6fdb2b9a8bb6157d714fe43f3fddfc9b"
+  },
+  "2023-05": {
+   "api_total": 82221,
+   "bytes": 4368981,
+   "dni": 0,
+   "filas": 82135,
+   "kept": 82135,
+   "masked": 0,
+   "nie": 0,
+   "other": 86,
+   "sha256": "4d8db266359bb506a9d5126dc74401b6b02babcf2a81d0fabb2c165c970a13bf"
+  },
+  "2023-06": {
+   "api_total": 90845,
+   "bytes": 4644297,
+   "dni": 0,
+   "filas": 90701,
+   "kept": 90701,
+   "masked": 0,
+   "nie": 0,
+   "other": 144,
+   "sha256": "a45fba5a48c6a8550734efb93497478629e70a7b9ea6fe7734ee854b60e3cda8"
+  },
+  "2023-07": {
+   "api_total": 68336,
+   "bytes": 3582083,
+   "dni": 3,
+   "filas": 68164,
+   "kept": 68164,
+   "masked": 0,
+   "nie": 0,
+   "other": 169,
+   "sha256": "4e238c74c79a715b97668fb9a9ecdc5fffb2570ca86afc7b74f27f08652f365e"
+  },
+  "2023-08": {
+   "api_total": 47866,
+   "bytes": 2442229,
+   "dni": 0,
+   "filas": 47527,
+   "kept": 47527,
+   "masked": 0,
+   "nie": 0,
+   "other": 339,
+   "sha256": "5ad8e600421e8498f25b630b7d530d1380cbe1154de8ea5af1d04ab18c908c42"
+  },
+  "2023-09": {
+   "api_total": 99538,
+   "bytes": 4971591,
+   "dni": 0,
+   "filas": 99292,
+   "kept": 99292,
+   "masked": 0,
+   "nie": 0,
+   "other": 246,
+   "sha256": "a2be99bb1fd1306206904cb0b3570b52f37babd72a934eee107d75eff8b3d0d7"
+  },
+  "2023-10": {
+   "api_total": 92912,
+   "bytes": 4823473,
+   "dni": 0,
+   "filas": 92586,
+   "kept": 92586,
+   "masked": 0,
+   "nie": 1,
+   "other": 325,
+   "sha256": "3d3a51292caff3c69bd5a9a7be57935af0ce6fa5028ad5ebbd8c24486e6378c1"
+  },
+  "2023-11": {
+   "api_total": 114179,
+   "bytes": 6002824,
+   "dni": 1,
+   "filas": 113816,
+   "kept": 113816,
+   "masked": 0,
+   "nie": 0,
+   "other": 362,
+   "sha256": "3a32a5e03eddc097e819a3676f4c4b0e74a41514523ff7caafaedb02960c71af"
+  },
+  "2023-12": {
+   "api_total": 251919,
+   "bytes": 12273564,
+   "dni": 2,
+   "filas": 251726,
+   "kept": 251726,
+   "masked": 0,
+   "nie": 1,
+   "other": 190,
+   "sha256": "a8936797962bad8b5ed16da286001bc13bc94b1c5006dda1cdb9fcdff9901667"
+  },
+  "2024-01": {
+   "api_total": 91068,
+   "bytes": 4241711,
+   "dni": 0,
+   "filas": 91048,
+   "kept": 91048,
+   "masked": 0,
+   "nie": 0,
+   "other": 20,
+   "sha256": "5665fd610e4186b153dedc5cdc1f34b8c590bcdaabd2917e381fabaff69a0925"
+  },
+  "2024-02": {
+   "api_total": 54365,
+   "bytes": 2710353,
+   "dni": 2,
+   "filas": 54322,
+   "kept": 54322,
+   "masked": 0,
+   "nie": 0,
+   "other": 41,
+   "sha256": "f50a812afb2dd03d943ac85255b2d3f21a80f5bb495ad9c3e8bd647398c3ea1b"
+  },
+  "2024-03": {
+   "api_total": 62682,
+   "bytes": 3234393,
+   "dni": 0,
+   "filas": 62603,
+   "kept": 62603,
+   "masked": 0,
+   "nie": 0,
+   "other": 79,
+   "sha256": "d0fcfcea3029d8961b5d9cbf52d023a58c1680c959e1e8e9239189b06526f6b8"
+  },
+  "2024-04": {
+   "api_total": 66662,
+   "bytes": 3476599,
+   "dni": 0,
+   "filas": 65947,
+   "kept": 65947,
+   "masked": 0,
+   "nie": 1,
+   "other": 714,
+   "sha256": "2f9b1c831f768bf6234223c9113dd1a7dd097c51eac877aafaa80ccb7d3510b7"
+  },
+  "2024-05": {
+   "api_total": 103731,
+   "bytes": 5225697,
+   "dni": 0,
+   "filas": 103525,
+   "kept": 103525,
+   "masked": 0,
+   "nie": 0,
+   "other": 206,
+   "sha256": "536adb00948c99210ecd3a587111186663014369dc27b361b1bd7653da98a6b9"
+  },
+  "2024-06": {
+   "api_total": 148965,
+   "bytes": 7270169,
+   "dni": 0,
+   "filas": 148778,
+   "kept": 148778,
+   "masked": 0,
+   "nie": 0,
+   "other": 187,
+   "sha256": "a0c8398eb62ab229cb3d5bc40762c12174f6988a37842ec81e0a3ce5e90bd652"
+  },
+  "2024-07": {
+   "api_total": 102526,
+   "bytes": 5242298,
+   "dni": 3,
+   "filas": 102286,
+   "kept": 102286,
+   "masked": 0,
+   "nie": 3,
+   "other": 234,
+   "sha256": "e755c6a7f3cb88a04b103ab45855109a2b717f5752f53feac685f505907ac69d"
+  },
+  "2024-08": {
+   "api_total": 45206,
+   "bytes": 2407298,
+   "dni": 0,
+   "filas": 45006,
+   "kept": 45006,
+   "masked": 0,
+   "nie": 0,
+   "other": 200,
+   "sha256": "dacea7822851336a0bd50b43c96006d59c0195aaebd3155daabf02551949597f"
+  },
+  "2024-09": {
+   "api_total": 96985,
+   "bytes": 4905499,
+   "dni": 0,
+   "filas": 96650,
+   "kept": 96650,
+   "masked": 0,
+   "nie": 0,
+   "other": 335,
+   "sha256": "4fbd509a0e2d7b0e5aba6050498c47d9a42b552095329ac714e275435c1dc174"
+  },
+  "2024-10": {
+   "api_total": 118568,
+   "bytes": 5943935,
+   "dni": 1,
+   "filas": 117651,
+   "kept": 117651,
+   "masked": 0,
+   "nie": 1,
+   "other": 915,
+   "sha256": "b158506bd8e7b67a75066597c5826c2973847b26377e56a4e51d64b87d45fece"
+  },
+  "2024-11": {
+   "api_total": 111464,
+   "bytes": 5764009,
+   "dni": 3,
+   "filas": 110875,
+   "kept": 110875,
+   "masked": 0,
+   "nie": 1,
+   "other": 585,
+   "sha256": "6d47803616bfe5a052fd8269ca688ce1fc261bd411650c9c503114b63879f2ab"
+  },
+  "2024-12": {
+   "api_total": 201731,
+   "bytes": 9927456,
+   "dni": 0,
+   "filas": 201160,
+   "kept": 201160,
+   "masked": 0,
+   "nie": 0,
+   "other": 571,
+   "sha256": "ea221e85c08fc1919224f71d60660bee5cdb61820a60c8f18af2fa7b13c489bc"
+  },
+  "2025-01": {
+   "api_total": 2468569,
+   "bytes": 1724650,
+   "dni": 0,
+   "filas": 38248,
+   "kept": 38248,
+   "masked": 2427382,
+   "nie": 1,
+   "other": 2938,
+   "sha256": "8c224355aa9659fe48f6657337180483eb95b67f756d6db0f922b607fdff0a10"
+  },
+  "2025-02": {
+   "api_total": 1584432,
+   "bytes": 2406991,
+   "dni": 1,
+   "filas": 49497,
+   "kept": 49497,
+   "masked": 1534493,
+   "nie": 2,
+   "other": 439,
+   "sha256": "b09db5c960d3332fdb5fa025edf8b2f7d21505812773acf6c8a16160d8136d7f"
+  },
+  "2025-03": {
+   "api_total": 1519259,
+   "bytes": 3239256,
+   "dni": 0,
+   "filas": 64272,
+   "kept": 64272,
+   "masked": 1453713,
+   "nie": 0,
+   "other": 1274,
+   "sha256": "9aadd1b696a6c3cbe41ffc2656e7aa8e01999a81ca234da390375dd6a3f70ff6"
+  },
+  "2025-04": {
+   "api_total": 766085,
+   "bytes": 3354047,
+   "dni": 0,
+   "filas": 67490,
+   "kept": 67490,
+   "masked": 698202,
+   "nie": 0,
+   "other": 393,
+   "sha256": "eeb3459398d95b703dc20986983bc1012dab9efca3a46b23093b1fc324b48034"
+  },
+  "2025-05": {
+   "api_total": 743526,
+   "bytes": 5350709,
+   "dni": 0,
+   "filas": 106582,
+   "kept": 106582,
+   "masked": 636811,
+   "nie": 0,
+   "other": 133,
+   "sha256": "b5f83c4b7a44189ab5640b4e72f115810667f1157d11b64221513b6716b164d0"
+  },
+  "2025-06": {
+   "api_total": 830799,
+   "bytes": 5268029,
+   "dni": 0,
+   "filas": 103009,
+   "kept": 103009,
+   "masked": 727715,
+   "nie": 0,
+   "other": 75,
+   "sha256": "c1aa8ffd199311f66355f2943185794f127d6e86a177386beb6788c99158fd81"
+  },
+  "2025-07": {
+   "api_total": 423476,
+   "bytes": 4562959,
+   "dni": 0,
+   "filas": 83850,
+   "kept": 83850,
+   "masked": 339459,
+   "nie": 0,
+   "other": 167,
+   "sha256": "d58318671bddd301e9a7f2cfbd93619c557c115e5f45d0b982049bdd9fa4e09d"
+  },
+  "2025-08": {
+   "api_total": 511906,
+   "bytes": 2530579,
+   "dni": 0,
+   "filas": 47117,
+   "kept": 47117,
+   "masked": 464635,
+   "nie": 0,
+   "other": 154,
+   "sha256": "53f17fb4e7116b6271556a1f107d5599a71985aac054a50e14e67d32076977bc"
+  },
+  "2025-09": {
+   "api_total": 711164,
+   "bytes": 4335700,
+   "dni": 0,
+   "filas": 82011,
+   "kept": 82011,
+   "masked": 628888,
+   "nie": 1,
+   "other": 264,
+   "sha256": "450dc6aeae62d324d4d31f4529ad5000237725a3aa072a6fd4cd1e9a02661cff"
+  },
+  "2025-10": {
+   "api_total": 859345,
+   "bytes": 5201130,
+   "dni": 0,
+   "filas": 98492,
+   "kept": 98492,
+   "masked": 760432,
+   "nie": 2,
+   "other": 419,
+   "sha256": "53a78ca5e8cb601406bdcc39290aaf627a3472bc76f4cb691d46815dadd4af75"
+  },
+  "2025-11": {
+   "api_total": 3203695,
+   "bytes": 5574478,
+   "dni": 4,
+   "filas": 106246,
+   "kept": 106246,
+   "masked": 3096554,
+   "nie": 3,
+   "other": 888,
+   "sha256": "9d3d2126083d006046f1c2e02bfd65cd822a712e039da0baefd8d803e9fe4f12"
+  },
+  "2025-12": {
+   "api_total": 6080927,
+   "bytes": 7970509,
+   "dni": 0,
+   "filas": 157229,
+   "kept": 157229,
+   "masked": 5922954,
+   "nie": 2,
+   "other": 742,
+   "sha256": "dbe3e8dc2822c09feed588f7ee1add014075ef3d5bd1b2db5fa02d4afcc04a85"
+  },
+  "2026-01": {
+   "api_total": 770815,
+   "bytes": 792311,
+   "dni": 2,
+   "filas": 16236,
+   "kept": 16236,
+   "masked": 754168,
+   "nie": 0,
+   "other": 409,
+   "sha256": "a76fd1322f52ec307fe97b58d9bdd039f69652190bbfd61ebc61b9634d5eba39"
+  },
+  "2026-02": {
+   "api_total": 1021040,
+   "bytes": 1780015,
+   "dni": 0,
+   "filas": 36225,
+   "kept": 36225,
+   "masked": 984798,
+   "nie": 0,
+   "other": 17,
+   "sha256": "50375c0641649cea2971b978f331480bbc345692df1118e1413db7367998ba7b"
+  },
+  "2026-03": {
+   "api_total": 1499884,
+   "bytes": 3011218,
+   "dni": 0,
+   "filas": 61592,
+   "kept": 61592,
+   "masked": 1438101,
+   "nie": 0,
+   "other": 191,
+   "sha256": "8e02b72b099558583a7458068e26510201860c444216419f25de82b27869b286"
+  },
+  "2026-04": {
+   "api_total": 752378,
+   "bytes": 2570313,
+   "dni": 0,
+   "filas": 46095,
+   "kept": 46095,
+   "masked": 705626,
+   "nie": 0,
+   "other": 657,
+   "sha256": "a17b66964ed4fca33261f4e2a79f89d8cad18b716798651df3bc681e2ad22601"
+  },
+  "2026-05": {
+   "api_total": 935712,
+   "bytes": 2982414,
+   "dni": 0,
+   "filas": 54778,
+   "kept": 54778,
+   "masked": 880636,
+   "nie": 0,
+   "other": 298,
+   "sha256": "629de771229e88fd7f09f8def0054bb75e1cfd52b3f7d31f7ead501c54898c9e"
+  },
+  "2026-06": {
+   "api_total": 710580,
+   "bytes": 5141824,
+   "dni": 0,
+   "filas": 99286,
+   "kept": 99286,
+   "masked": 610796,
+   "nie": 0,
+   "other": 498,
+   "sha256": "c8681480cea84ec8737ab3600848ba25093ff40da0f94231b02404d103f824fe"
+  },
+  "2026-07": {
+   "api_total": 913384,
+   "bytes": 3388473,
+   "dni": 0,
+   "filas": 62923,
+   "kept": 62923,
+   "masked": 849663,
+   "nie": 0,
+   "other": 798,
+   "sha256": "5c235c2de4dfecba72d8122cc99626bdbbd82f9eb694deab24e29c2f2ee7bbda"
+  },
+  "2026-08": {
+   "api_total": 428797,
+   "bytes": 1594221,
+   "dni": 0,
+   "filas": 27756,
+   "kept": 27756,
+   "masked": 400480,
+   "nie": 0,
+   "other": 561,
+   "sha256": "050b7459880350cdc58847027653421720ac543f39a4a4a6c149ef89889aefb4"
+  },
+  "2026-09": {
+   "api_total": 1665994,
+   "bytes": 4480565,
+   "dni": 0,
+   "filas": 88432,
+   "kept": 88432,
+   "masked": 1577411,
+   "nie": 0,
+   "other": 151,
+   "sha256": "ea85e023d173349d5e94c05c88149a34971ab668c7d7e59f74f0ce794aa6457d"
+  },
+  "2026-10": {
+   "api_total": 598051,
+   "bytes": 3278132,
+   "dni": 0,
+   "filas": 60229,
+   "kept": 60229,
+   "masked": 537691,
+   "nie": 0,
+   "other": 131,
+   "sha256": "a2d8c4694e6839a90d29e5029ac207220aba6bbe07874838bd68af4149c3eba6"
+  },
+  "2026-11": {
+   "api_total": 206485,
+   "bytes": 2584788,
+   "dni": 0,
+   "filas": 48656,
+   "kept": 48656,
+   "masked": 157728,
+   "nie": 0,
+   "other": 101,
+   "sha256": "6fb846b34ed71190966aacb5289c5382d4b5e999f7c0138f80a6b5845deb0131"
+  }
+ },
+ "convocatorias": {
+  "2014": {
+   "bytes": 199005,
+   "filas": 26322,
+   "sha256": "0d7390bccc72e5ac39c2a2733abe0939169fe90b20c5cc4144eaefd5a31974e5"
+  },
+  "2015": {
+   "bytes": 164050,
+   "filas": 19395,
+   "sha256": "1efbe8c450936ad945119783caa03edea2af2bcf4590453639978e483f4d2fec"
+  },
+  "2016": {
+   "bytes": 1266986,
+   "filas": 25721,
+   "sha256": "aa7e1509d3438ef547552653bc8b5cb60ae20519557020b825b38c006a1bf262"
+  },
+  "2017": {
+   "bytes": 2145594,
+   "filas": 49714,
+   "sha256": "041b680dada1be3c183803d2d369fd83871ced39994b608449bab3c87ae43a81"
+  },
+  "2018": {
+   "bytes": 2370732,
+   "filas": 52131,
+   "sha256": "1ba6aa34cff33ea0704270dd8d67f0aa4ce8bb750f0ec73bdbfc403de048d15d"
+  },
+  "2019": {
+   "bytes": 2529086,
+   "filas": 55734,
+   "sha256": "cc8941cbca9156e42c1e4f3469e01c47a51826439cf84dd9cb349a17c195ef68"
+  },
+  "2020": {
+   "bytes": 2627653,
+   "filas": 50614,
+   "sha256": "c3390afb2dc8b50ebf07ce3b5a9f0939a6171ac1a91e52083e506e7c396026c7"
+  },
+  "2021": {
+   "bytes": 3307931,
+   "filas": 57053,
+   "sha256": "d9cef6b17465a9b5d1f96fe6ecc5d22abce4756d8927710268bf8fa0104aee4c"
+  },
+  "2022": {
+   "bytes": 3688822,
+   "filas": 62716,
+   "sha256": "b0a47643b9452837c7ac47ad3013cc8cb234b43177f4dae465c97c0ca769b113"
+  },
+  "2023": {
+   "bytes": 3922863,
+   "filas": 66706,
+   "sha256": "e190229a6c8b7dc32914d5e25007298cddd219abc13b8e2b5ac90027d3583e70"
+  },
+  "2024": {
+   "bytes": 4063160,
+   "filas": 67327,
+   "sha256": "5ee03c74a4e7e23572b73b3edfb708cbf2afdd9e5058d1cd6f3824824b06d6e7"
+  },
+  "2025": {
+   "bytes": 4360100,
+   "filas": 70232,
+   "sha256": "c0ced5bca86f1a6554fb7c59bfb63d13c6bfbf6414513998fbe71facddef6676"
+  },
+  "2026": {
+   "bytes": 4105674,
+   "filas": 65975,
+   "sha256": "5dbe4e12b6f4f23e6028baccc69e201d9e057d58d1a3a163675456cddf05782c"
+  },
+  "pre-2014": {
+   "bytes": 1426,
+   "filas": 16,
+   "sha256": "d497aeb2a05bcc975cd44a76aef3a80415543b30eb3838887963591f5179aaaa"
+  }
+ },
+ "generado": "2026-12-06T16:29:18",
+ "incremental": {}
+}
